@@ -1,0 +1,21 @@
+EFFECT PARITY CONTRACT
+
+Canonical public reference: https://guide.alightmotion.com/effects/ (official index, observed 169 linked effect entries on 2026-11-28; index may change and may not represent every version). Discover the full index at execution, record effect name, reference URL, observed date and version/source where available. Do not hardcode a guessed effect count or copy documentation text/images. Derive independent effect implementation from public semantics, mathematical primitives and authorized user-created comparison fixtures. Document unknown parameters rather than inventing defaults. If no network, use categories/examples below and record that inventory verification is blocked. Never claim parity based on name alone.
+
+Coverage buckets (minimum, not a substitute for index):
+- Blur/filter: box and Gaussian variants, directional/zoom/spin/lens, motion and masking/inner blur, sharpening/unsharp.
+- Color/light: exposure/gamma/brightness/contrast, hue/saturation/vibrance, channel remaps, temperature, tint, gradients/palette/spectral mapping, highlights/shadows, color replacement, RGB separation, glow families, vignette, flare.
+- Distortion: wave/ripple, displacement maps and polar variants, turbulence, bends/curls, magnification, pinch/bulge, swirl, stretch, perspective, tiles and kaleidoscope.
+- Procedural: seeded noise, fractal patterns, cloud, stars, grids, stripes, dots, Voronoi, lightning-like animation, checker, halftone and mosaic.
+- Geometry/3D: sphere/ellipsoid, cube, cylinder, prism, torus, pyramid and other polyhedra, 360 projection transforms, surface/bump and raster extrusion where documented.
+- Motion: shake, jitter, swing, spin, oscillation, pulse, path movement, echo and time quantization. Use deterministic random seed.
+- Drawing/edges: edge detection, bevel, stroke/taper, drawing progress, feather, roughen/smooth, edge glow, shadows, contour effects.
+- Matte/masks: chroma and luma key, matte erosion/dilation, solid matte, wipes and dissolves, background-dependent effects.
+- Repetition: linear/radial/grid/scatter/path, tiles, mirroring and offset; bounded repeats.
+- Opacity/transitions: fades, blink/flicker, pulse, wipe variants, dissolves.
+- Text/time: per-glyph transform/spacing/progress/randomization, timecode, counter, text layout aware effects.
+- Specialized/multi-pass: rays/streaks, glass/refraction, tunnel, background copy/fill, other documented effects; identify third-party licensing, implement own equivalent only when permitted. Do not copy third-party shaders.
+
+Registry requirements: each effect uses stable internal ID, aliases (including observed XML IDs), category, typed parameter schema, units/range/default, interpolation type, keyframe and dependency support, color/alpha and bounds behavior, GPU capability, quality tiers, implementation version. No guessed mapping. Preserve raw unknown values in compatibility metadata. Shared mathematical primitives only when output semantics actually match. Provide UI for every supported parameter, preview icon generated from real sample, parameter validation and reasonable bounds. Track presets/variants separately from effect count. Export/import round-trip and clone stack.
+
+Effect acceptance per effect: (1) real implementation, (2) default and non-default visual fixtures, (3) animated parameter fixture, (4) alpha/edge/resize and compositing checks, (5) deterministic seeded repeatability, (6) XML ID/parameter compatibility test where observed, (7) GPU fallback or clear unsupported message, (8) measured performance when device available. Golden reference from original lawful fixtures; compare using tolerance and document differences, no fabricated competitor screenshots. Use numeric metrics for exact algorithms and perceptual metrics for approximate comparisons. Explicit parity status: exact_verified / approximate_verified / implemented_unverified / partial / unsupported. A no-op or placeholder shader is unsupported. Record independent docs/effects.csv: internal_id,reference_name,source_url,observed_id,params,implementation,status,fixture,preview_ms,notes. Keep tests fast; batch expensive fixtures in CI.

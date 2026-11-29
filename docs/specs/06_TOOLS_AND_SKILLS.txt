@@ -1,0 +1,17 @@
+CODEX CLOUD TOOL ROUTING | TOKEN BUDGET
+
+Cloud differs from CLI: tools, MCP, network, SDK and repo mounts depend on environment. Discover available tools; do not assume plugins installed on user phone are available. No Termux commands or local Android download path. Do not require user to buy services. The custom skills bundled in .agents/skills are plain repository instructions; use them directly if automatic discovery unavailable. No automatic remote plugin installation.
+
+Priority routing:
+1. Built-in shell/git/rg/build/test and local filesystem: always primary for implementation and verification.
+2. GitHub connector (optional, only authorized): read existing/reference repo metadata/licenses or report CI failures; no auto-push/publish/PR unless authorized. Source deliverable is a standalone zip.
+3. Context7 (optional): fetch precise current docs for Kotlin/Compose/Media3/NDK/Gradle, not broad searches; verify against official Android docs.
+4. Superpowers (optional): planning, systematic debugging, verification, review if available. If absent, bundled skills below replace workflow; don't install random packages with same name.
+5. Browser/web/Firecrawl (optional): official AM docs, public reviews excluding Reddit, licensed asset references, Android docs. Prefer short targeted queries, no scrape of private endpoints or copyrighted assets.
+6. Figma (optional): only if user-provided/authorized reference or actual editable design required; not needed to build app. Use screenshot-based UI comparison of own app via emulator instead.
+7. REA (optional): inspect only own/authorized APK or user-created exported project samples when necessary for lawful interoperability. Do not unpack proprietary APK resources, bypass protections, or extract code/shaders/assets from AM. No assumption REA works in cloud. Public docs + test fixtures preferred.
+8. Android emulator/ADB/Perfetto/Gradle/CMake/NDK: use when present, log unavailable environment capabilities. Playwright is for browser tools, not a substitute for Android UI tests.
+
+Bundled skills (project-local): aevix-engine, aevix-interop, aevix-qa, aevix-delivery. Read only the relevant skill when entering its domain. AGENTS.md is the short persistent contract.
+
+Token economy: maintain compact PROGRESS.md with milestone, changed paths, verified commands and next blocker. docs/coverage.csv is source of truth; use grep/filter instead of repeatedly reading whole file. Don't copy entire official effect docs into context; index and link, open individual effect only when implementing. Work in batches and test after each. Use narrow diffs, bounded log tail and first error, no repeated full repo scans. Avoid blanket subagents or duplicate work. When context shrinks, record exact state and next runnable action. Prioritize real implementation over explanations. Do not skip tests/critical features solely to save tokens; if incomplete mark status honestly.

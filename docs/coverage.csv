@@ -1,0 +1,45 @@
+area,requirement,status,evidence
+app,Offline Android Compose app and local files,implemented,AndroidManifest.xml and MainActivity.kt
+projects,Portrait creation keeps the Create action visible,verified,scripts/test_portrait_create.py and API 28 screenshots 02-create and 03-empty-editor
+projects,Create open search sort duplicate rename trash restore and recovery,partial,API 28 template save and reopen smoke plus ProjectInteropTest
+projects,Light Studio and source-rendered project thumbnails,implemented,Dashboard.kt and HomeComponents.kt
+projects,Folders and project batch manager,not_started,See KNOWN_GAPS.md
+scene,Validated versioned snapshots and reversible edit history,verified,SceneTest and ProjectInteropTest
+timeline,Integer frame clock including 29.97 fps and curve evaluation,verified,SceneTest
+timeline,Scrubbing snapping split duplicate multi-select zoom reorder and editable timing,implemented,StudioTimeline.kt and ContextTools.kt
+timeline,Full batch keyframe tools and graph gestures,partial,InlineGraph has editable cubic handles and easing mapping
+layer,Image text solid shape and editable path layers plus null parenting,implemented,SceneRenderer.kt and AddStudio.kt
+layer,Blend modes and alpha matte,partial,NativeGpuTest verified alpha matte and blend modes need individual goldens
+layer,Camera 3D nested composition and adjustment layers,not_started,See KNOWN_GAPS.md
+renderer,GLES3 native composition and readback,verified,NativeGpuTest and interactive TextureView smoke on API 28 x86_64
+renderer,Thermal quality scale and preview backpressure,partial,No physical thermal or benchmark results
+effects,56 animated typed original effects with real shader operation,verified,Host scripts/test_shaders.py and typed registry
+effects,Public effect inventory and reference effect fixtures,partial,169 references and 31 candidate matches in effects.csv
+effects,Per-reference behavior parity and compatible XML IDs,blocked,No lawful comparison fixtures or IDs supplied
+effects,Search categories stack edits native previews and parameter keyframes,implemented,EffectStudio.kt and StudioEditTest.kt
+effects,Local effect favorites and recently added effects,implemented,SharedPreferences in EffectStudio.kt
+effects,User effect preset management,not_started,See KNOWN_GAPS.md
+vector,Pen freehand editable anchors and Bézier handles with contour operations,implemented,VectorDialog.kt and StudioEditTest.kt
+vector,Vector fill stroke trim and dashes,partial,VectorDialog.kt and VectorTools.kt
+vector,Editable geometric SVG subset with diagnostics,verified,ProjectInteropTest
+vector,Taper pressure path morph authoring and complex SVG,partial,Morph validation helper only
+text,Text sizing alignment line spacing bold system fonts and local fonts,partial,TextStudio.kt and SceneRenderer.kt
+text,Text on path per-character animation and full font library,not_started,See KNOWN_GAPS.md
+assets,Offline editable shapes easings sound and starter projects,implemented,asset-manifest.json
+assets,Full planned original category library,partial,Counts in asset-manifest.json and missing categories in KNOWN_GAPS.md
+media,SAF still audio and video sources with bounded decoding and relink,partial,MediaWorkflow.kt and TextMediaWorkflowTest
+media,Editable local template replacement with slot timing and true preview,implemented,TemplateSetup.kt and TemplateWorkflowTest
+layer,Transparent solid gradient and still image fill with shadow and stroke,implemented,ContextTools.kt FillAndGraph.kt and StudioRenderTest
+media,AudioTrack clock and PCM AAC conversion gain pan fades mute and resampling,implemented,AudioMixer.kt and PreviewAudio.kt
+media,Video proxy beat markers waveform EQ ducking speed curves and HDR,not_started,See KNOWN_GAPS.md
+interop,Portable JSON ZIP and Aevix XML round-trip and asset hashes,verified,ProjectInteropTest
+interop,Adversarial XML ZIP traversal and digest validation,verified,ProjectInteropTest
+interop,Alight Motion XML import export links and other proprietary presets,blocked,No authorized Alight XML fixtures
+export,MP4 H.264 with AAC for audible projects,verified,ExportTest on API 28 x86_64
+export,PNG export and interrupted sequence file cleanup,verified,ExportTest on API 28 x86_64
+export,JPEG PNG sequence WAV HEVC Aevix package XML and SVG outputs,partial,Device-dependent HEVC and additional format verification pending
+export,GIF WebM background process recovery and export queue,not_started,See KNOWN_GAPS.md
+quality,Localized high-contrast controls and layout for narrow and wide displays,partial,English main UI and selected Indonesian strings
+quality,POCO C71 thermal FPS PSS native memory and flagship measurements,not_started,No physical device results
+delivery,Source extraction Gradle tasks APK signature and workflow syntax,verified,BUILD_REPORT.md and actionlint
+delivery,Hosted GitHub Actions run,not_started,Workflow checked locally with no repository publication

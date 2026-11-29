@@ -1,0 +1,24 @@
+QUALITY, USER PAIN POINTS, TEST GATES
+
+Sources and limits: official AM help confirms preview lag, resource/RAM failures, unsupported media, export crashes and progress beyond 100% (iOS article), project loss after reinstall without backup. These establish failure modes, not a source-code diagnosis or representative prevalence. At execution also sample public Google Play/App Store reviews and official support (no Reddit), only if allowed/reachable; record URLs, date, version/platform, sampling method, paraphrased issue, evidence vs hypothesis. No invented statistics, testimonials or competitor internal implementation claims. See 08_REFERENCES.txt.
+
+Trace each issue to docs/issues.csv with evidence, possible cause, reproduction, proposed fix, test, status:
+- Preview lag/jank: hypothesis GPU overdraw, expensive effects or synchronous decode; implement quality adaptation, cache/invalidation, frame pacing, dedicated render/decode. Test 720p layered fixtures, rapid scrubbing, p95 frame time and UI responsiveness.
+- OOM/native crash: hypothesis texture/decoder pressure or leaks; bounded pools, ownership/cleanup, trim callbacks, proxy mode and journal. Test repeated open/close, 50+ layers where feasible, context loss, low-memory simulation; report measured PSS/native memory.
+- Export fail/stuck/>100%: validate media/codec/storage before starting; render pipeline with exact frame counts, progress states render/encode/mux/finalize, clamp visible progress and finish only after actual validation; timeout and cancellation, retry with alternatives; preserve project and partial output policy. Test corrupt media, disk full simulation, cancel, background/foreground, decode/encode failure, playable output.
+- Missing/black media/preset: resolve URI/file/font before render; precise diagnostic per layer, relink, unsupported effect marker; never mislabel black frame as success. Test missing/corrupt assets and recover without losing transforms.
+- Audio/video drift: integer/rational clock, PTS-based seeking/mixing and resampling; test synthetic click/flash at known timestamps, 24/30/60 fps, 29.97 and VFR, long timeline.
+- Project loss: atomic write, transaction/journal, snapshot, backup with media, recovery after forced kill; test corrupted latest save, interrupted migration, disk full and restore. Warn uninstall removes app-private projects, offer external backup.
+- Device heat/battery: adaptive quality/decoder budget, pause work when idle, no continuous polling, thermal state monitoring. Report real device data when possible.
+- Timeline discomfort: small touch targets, accidental selections, imprecise scrubs, buried effects; accessible controls, haptic optional, undo, snapping, zoom, searchable effect/asset lists and consistent inspector. Test gestures and orientation.
+- Monetization interruptions: no ads, upsell, watermark, account or online dependency. Airplane-mode core workflow test.
+
+TEST PLAN:
+1. Unit: scene graph and cycle checks, interpolation/curves, transform/masks/color, command history, serialization migrations, parser adversarial input, asset manifests, effect registry, timebase, export state machine.
+2. Native: host tests where portable, Android instrumentation for GL context, deterministic render fixtures and shader compile errors, buffer lifecycle, context loss. Sanitizers where actually supported. No relying solely on JVM mocks for native effects.
+3. Instrumentation/UI: clean launch/create/import/edit/play/keyframe/effect/vector/replace/save/reopen/export/share; verify output bytes/metadata, not just screenshots. Test permissions denied, rotation, background process kill, accessibility labels. Use emulator if available; no claim physical-device validation unless actually run.
+4. Performance: reproducible scenes simple/medium/stress, repeated iterations and device descriptors, preview at chosen scale, export resolution/time, frame time/PSS/thermal. Targets 30fps low-end simple 720p and 60fps capable device only; report failures and regressions. No synthetic FPS display pretending benchmark.
+5. Security/licensing: local data, no unnecessary permissions, no dynamic code, secure XML/ZIP/SVG, bounded image/audio decode, no secrets, SPDX or license files for deps and assets, no unapproved network.
+6. CI: wrapper verification, dependency resolution, lint/test/assembleDebug and native checks, actual artifacts. Record exact commands, exit status/log paths and tests skipped. If cloud SDK/network not available, workflow remains unverified; do not claim success.
+
+Gate: all required screens have working actions; export produces a playable test file; persistence roundtrip; every effect has honest coverage state. Critical regressions block 'complete'. If scope cannot finish within cloud budget, deliver runnable partial source and structured remaining backlog. No fabricated test counts, screenshots or device performance.

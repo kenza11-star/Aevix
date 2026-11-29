@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Aevix</string>
+    <style name="Theme.Aevix" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141619</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

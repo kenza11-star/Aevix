@@ -1,0 +1,1491 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "ellipse",
+      "title": "Ellipse",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "rectangle",
+      "title": "Rectangle",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "rounded",
+      "title": "Rounded rectangle",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "heart",
+      "title": "Heart",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "cross",
+      "title": "Cross",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "arrow",
+      "title": "Arrow",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "bolt",
+      "title": "Bolt",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "chevron",
+      "title": "Chevron",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-3",
+      "title": "Triangle",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-4",
+      "title": "Diamond",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-5",
+      "title": "5-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-6",
+      "title": "6-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-7",
+      "title": "7-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-8",
+      "title": "8-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-9",
+      "title": "9-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-10",
+      "title": "10-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-11",
+      "title": "11-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-12",
+      "title": "12-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-13",
+      "title": "13-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-14",
+      "title": "14-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "polygon-15",
+      "title": "15-sided polygon",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-3",
+      "title": "3-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-4",
+      "title": "4-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-5",
+      "title": "5-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-6",
+      "title": "6-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-7",
+      "title": "7-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-8",
+      "title": "8-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-9",
+      "title": "9-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-10",
+      "title": "10-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-11",
+      "title": "11-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-12",
+      "title": "12-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-13",
+      "title": "13-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "star-14",
+      "title": "14-point star",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-8",
+      "title": "8-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-9",
+      "title": "9-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-10",
+      "title": "10-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-11",
+      "title": "11-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-12",
+      "title": "12-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-13",
+      "title": "13-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-14",
+      "title": "14-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "burst-15",
+      "title": "15-ray burst",
+      "category": "Vector shapes",
+      "tags": [
+        "Vector shapes"
+      ],
+      "version": 1,
+      "format": "Editable path recipe",
+      "source": "VectorTools.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "ShapeSample",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "signal",
+      "title": "Signal ident",
+      "category": "Intro",
+      "tags": [
+        "Intro"
+      ],
+      "version": 1,
+      "format": "Scene recipe",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Editable template in editor",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "orbit",
+      "title": "Orbit loop",
+      "category": "Loop",
+      "tags": [
+        "Loop"
+      ],
+      "version": 1,
+      "format": "Scene recipe",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Editable template in editor",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "kinetic",
+      "title": "Frame by frame",
+      "category": "Typography",
+      "tags": [
+        "Typography"
+      ],
+      "version": 1,
+      "format": "Scene recipe",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Editable template in editor",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "lower",
+      "title": "Studio caption",
+      "category": "Lower third",
+      "tags": [
+        "Lower third"
+      ],
+      "version": 1,
+      "format": "Scene recipe",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Editable template in editor",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "linear",
+      "title": "Linear",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "hold",
+      "title": "Hold",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "standard",
+      "title": "Standard",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "anticipate",
+      "title": "Anticipate",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "overshoot",
+      "title": "Overshoot",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "elastic-rise",
+      "title": "Elastic rise",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "sine-in",
+      "title": "Sine In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "sine-out",
+      "title": "Sine Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "sine-in-out",
+      "title": "Sine In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quadratic-in",
+      "title": "Quadratic In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quadratic-out",
+      "title": "Quadratic Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quadratic-in-out",
+      "title": "Quadratic In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "cubic-in",
+      "title": "Cubic In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "cubic-out",
+      "title": "Cubic Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "cubic-in-out",
+      "title": "Cubic In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quartic-in",
+      "title": "Quartic In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quartic-out",
+      "title": "Quartic Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quartic-in-out",
+      "title": "Quartic In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quintic-in",
+      "title": "Quintic In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quintic-out",
+      "title": "Quintic Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "quintic-in-out",
+      "title": "Quintic In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "exponential-in",
+      "title": "Exponential In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "exponential-out",
+      "title": "Exponential Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "exponential-in-out",
+      "title": "Exponential In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "circular-in",
+      "title": "Circular In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "circular-out",
+      "title": "Circular Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "circular-in-out",
+      "title": "Circular In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "back-in",
+      "title": "Back In",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "back-out",
+      "title": "Back Out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "back-in-out",
+      "title": "Back In/out",
+      "category": "Easing",
+      "tags": [
+        "Easing"
+      ],
+      "version": 1,
+      "format": "Cubic Bézier or hold",
+      "source": "Library.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Curve panel",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0
+    },
+    {
+      "id": "ui-tick",
+      "title": "UI tick",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 9164,
+      "voice": "CHIME"
+    },
+    {
+      "id": "ui-confirm",
+      "title": "Confirm",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 33644,
+      "voice": "CHIME"
+    },
+    {
+      "id": "ui-dismiss",
+      "title": "Dismiss",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 23564,
+      "voice": "CHIME"
+    },
+    {
+      "id": "glass-rim",
+      "title": "Glass rim",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 74924,
+      "voice": "CHIME"
+    },
+    {
+      "id": "bell",
+      "title": "Soft bell",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 142124,
+      "voice": "CHIME"
+    },
+    {
+      "id": "air-rise",
+      "title": "Air rise",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 74924,
+      "voice": "SWEEP"
+    },
+    {
+      "id": "air-fall",
+      "title": "Air fall",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 67244,
+      "voice": "SWEEP"
+    },
+    {
+      "id": "quick-whoosh",
+      "title": "Quick whoosh",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 22124,
+      "voice": "SWEEP"
+    },
+    {
+      "id": "slow-pass",
+      "title": "Slow pass",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 134444,
+      "voice": "SWEEP"
+    },
+    {
+      "id": "sub-hit",
+      "title": "Sub hit",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 58604,
+      "voice": "IMPACT"
+    },
+    {
+      "id": "tap",
+      "title": "Wood tap",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 16364,
+      "voice": "IMPACT"
+    },
+    {
+      "id": "snap",
+      "title": "Bright snap",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 21644,
+      "voice": "IMPACT"
+    },
+    {
+      "id": "metal-hit",
+      "title": "Metal hit",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 85484,
+      "voice": "IMPACT"
+    },
+    {
+      "id": "light-rain",
+      "title": "Light rain",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 201644,
+      "voice": "TEXTURE"
+    },
+    {
+      "id": "low-wind",
+      "title": "Low wind",
+      "category": "Sound effects",
+      "tags": [
+        "Sound effects"
+      ],
+      "version": 1,
+      "format": "48 kHz mono PCM WAV",
+      "source": "SoundLibrary.kt",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "Place on timeline and play",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 0,
+      "rendered_bytes": 230444,
+      "voice": "TEXTURE"
+    },
+    {
+      "id": "aevix-mark",
+      "title": "Aevix mark",
+      "category": "UI art",
+      "tags": [
+        "UI art"
+      ],
+      "version": 1,
+      "format": "Vector drawable",
+      "source": "aevix_mark.xml",
+      "license": "Apache-2.0",
+      "provenance": "Original Aevix",
+      "preview": "App launcher",
+      "compatibility": "Aevix scene v1",
+      "bundled_bytes": 418
+    }
+  ]
+}

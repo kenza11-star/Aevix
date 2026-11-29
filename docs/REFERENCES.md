@@ -1,0 +1,7 @@
+# Reference notes
+
+The official [effect index](https://guide.alightmotion.com/effects/) was retrieved on 2026-11-28. The inventory contains 169 linked effects from that snapshot. The page does not identify a single Android build version. The inventory records reference names and candidate semantic counterparts. Original renderer tests do not establish feature parity or XML IDs. No reference media, code, assets, screenshots or shader binaries were reused.
+
+The official support sources listed in `issues.csv` describe known failure modes. The US Google Play listing for Android was also retrieved on 2026-11-28. A convenience sample of the first three reviews matching lag or export in the public response mentioned lag during editing, lag with several layers, and intermittent failures exporting short clips. The response did not expose app versions for this sample. The sample gives examples of user-reported symptoms. It does not measure prevalence or establish a root cause. The iOS public feed returned no review entries for the sample. [Google Play listing](https://play.google.com/store/apps/details?id=com.alightcreative.motion&hl=en&gl=US)
+
+AGP 8.13 supports Gradle 8.13 and API 36. Build tools, NDK, and CMake ZIPs were resolved from the public Android SDK repository. The Gradle wrapper JAR and distribution use upstream SHA-256 values. [AGP 8.13 documentation](https://developer.android.com/build/releases/past-releases/agp-8-13-0-release-notes) · [Gradle release checksums](https://gradle.org/release-checksums/)

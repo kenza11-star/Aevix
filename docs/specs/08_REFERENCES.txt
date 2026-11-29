@@ -1,0 +1,27 @@
+REFERENCE LINKS | checked for this pack 2026-11-28; recheck at execution
+Alight Motion official effect index: https://guide.alightmotion.com/effects/
+Performance guide: https://support.alightmotion.com/hc/en-us/articles/10537513451793-Performance-Guide
+Insufficient RAM: https://support.alightmotion.com/hc/en-us/articles/14508826457873-1285-Insufficient-RAM
+Export help: https://support.alightmotion.com/hc/en-us/articles/10537514944785-I-can-t-export-my-project-What-should-I-do
+Unsupported media/asset reader: https://support.alightmotion.com/hc/en-us/articles/16144444402065-Failed-Starting-Asset-Reader
+Export progress (iOS): https://support.alightmotion.com/hc/en-us/articles/16175350563217-My-project-s-exporting-process-exceeds-100-What-should-I-do
+Project backup: https://support.alightmotion.com/hc/en-us/articles/13724965664785-How-do-I-back-up-my-projects
+Project recovery: https://support.alightmotion.com/hc/en-us/articles/14508272023185-How-do-I-recover-my-projects
+Android rendering: https://developer.android.com/topic/performance/hardware-accel
+Android frame pacing: https://developer.android.com/games/sdk/frame-pacing
+Android codec: https://developer.android.com/reference/android/media/MediaCodec
+Codex docs: https://developers.openai.com/learn/codex
+
+Additional candidate sources (verify at execution, not bundled):
+https://github.com/Comett1225/AbsentMotion (reference only; verify license/version, independent new architecture)
+https://github.com/Hada45/Open-Motion (reference only; verify license)
+https://github.com/google/fonts
+https://github.com/lucide-icons/lucide
+https://kenney.nl/assets
+https://polyhaven.com/
+https://ambientcg.com/
+https://docs.github.com/actions
+https://developer.android.com/ndk
+https://developer.android.com/media/media3
+
+No Reddit. No complete copied docs or assets. Public review sample not included in this pack; request actual sampling by Codex if reachable. Prior support articles are evidence of failure modes, not frequencies or proof of internal root causes.
